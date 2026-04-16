@@ -1,4 +1,4 @@
-# Hi there, I'm Jacqueline Mariscal Iberri! aka: nostalgic_future 👋
+# Hi there, I'm Jacqueline! aka: nostalgic_future 👋
 
 ### Senior Software Support Engineer & Data Analyst
 I specialize in bridging the gap between complex data engineering and creative technology. Currently exploring the intersection of SQL, Python, and Generative Art.
