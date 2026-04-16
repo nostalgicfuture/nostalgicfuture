@@ -31,8 +31,8 @@ I specialize in bridging the gap between complex data engineering and creative t
 ### 🌐 Let's Connect
 * **Portfolio:** [Visit my site](https://nostalgicfuture.github.io/nostalgic-future-web/)
 * **Shadertoy:** [nostalgic_future](https://www.shadertoy.com/user/nostalgic_future)
-* **LinkedIn:** [Your LinkedIn Profile Link]
-* **Email:** [Your Email Address]
+* **LinkedIn:** https://www.linkedin.com/in/jmiberri/
+* **Email:** jacko2995@gmail.com
 
 ---
 *Peak productivity hours: 🦉 Night Owl (Búho) Mode*.
